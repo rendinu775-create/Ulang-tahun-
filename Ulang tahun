@@ -1,0 +1,28 @@
+<!ulang tahuh html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>Ucapan Ulang Tahun</title>
+  <style>
+    body {
+      background: black;
+      color: white;
+      text-align: center;
+      font-family: Arial, sans-serif;
+      padding-top: 100px;
+    }
+    h1 {
+      font-size: 50px;
+      color: gold;
+    }
+    p {
+      font-size: 24px;
+      color: pink;
+    }
+  </style>
+</head>
+<body>
+  <h1>🎉 Selamat Ulang Tahun Rendi! 🎂</h1>
+  <p>Semoga panjang umur, sehat selalu, dan semua impian tercapai 🥳✨</p>
+</body>
+</html>
